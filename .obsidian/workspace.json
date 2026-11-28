@@ -108,9 +108,21 @@
               "icon": "lucide-file",
               "title": "been 还是 gone"
             }
+          },
+          {
+            "id": "e3e2fef73e951221",
+            "type": "leaf",
+            "state": {
+              "type": "borrax-html-view",
+              "state": {
+                "file": "Audio/美式口语跟读29句_零基础学习卡.html"
+              },
+              "icon": "code-2",
+              "title": "美式口语跟读29句_零基础学习卡"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -310,8 +322,9 @@
       "hilighter:打开 HiLighter 书架": false
     }
   },
-  "active": "b2add69779da0924",
+  "active": "e3e2fef73e951221",
   "lastOpenFiles": [
+    "Audio/美式口语200句_零基础学习卡.html",
     "英语中常用副词.md",
     "常用征求他人意见看法和回应.md",
     "关系代词Who.md",
@@ -347,7 +360,6 @@
     "u4_s1_chunks_of_language_地道语块拆解笔记.md",
     "无论.md",
     "Mom Sees Son Cheat 地道英文表达拆解笔记.md",
-    "45个高级短语，助你自信进行英语对话.md",
     "未命名.canvas",
     "视频计划/第三次视频规划.canvas",
     "resource/Pasted image 20260824164212.png",
