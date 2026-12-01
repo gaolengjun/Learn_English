@@ -115,10 +115,10 @@
             "state": {
               "type": "borrax-html-view",
               "state": {
-                "file": "Audio/美式口语跟读29句_零基础学习卡.html"
+                "file": "Audio/Learn_Real-Life_English_What_I_Eat_in_a_Week.html"
               },
               "icon": "code-2",
-              "title": "美式口语跟读29句_零基础学习卡"
+              "title": "Learn_Real-Life_English_What_I_Eat_in_a_Week"
             }
           }
         ],
@@ -197,7 +197,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "New note2.md",
+                "file": "Audio/Learn_Real-Life_English_What_I_Eat_in_a_Week.html",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -207,7 +207,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "New note2 的反向链接列表"
+              "title": "反向链接"
             }
           },
           {
@@ -216,12 +216,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "New note2.md",
+                "file": "Audio/Learn_Real-Life_English_What_I_Eat_in_a_Week.html",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "New note2 的出链列表"
+              "title": "出链"
             }
           },
           {
@@ -259,7 +259,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "been 还是 gone.md",
+                "file": "Audio/Learn_Real-Life_English_What_I_Eat_in_a_Week.html",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -301,11 +301,12 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 572
+    "width": 572,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -324,6 +325,7 @@
   },
   "active": "e3e2fef73e951221",
   "lastOpenFiles": [
+    "Audio/美式口语跟读29句_零基础学习卡.html",
     "Audio/美式口语200句_零基础学习卡.html",
     "英语中常用副词.md",
     "常用征求他人意见看法和回应.md",
@@ -344,7 +346,6 @@
     "Audio/Bob_Topic_Change_英语学习.html",
     "Audio/Shadowing_Practice_Cafe_English_Learning.html",
     "Audio/The_Walking_Dead_Negan_English_Learning.html",
-    "Audio/Survival_English_Walking_Dead.html",
     "英语口语8个句子骨架_教学拆解文字稿.md",
     "如何谈论周末.md",
     "成为流利英语的正确方法.md",
