@@ -15,8 +15,8 @@
               "state": {
                 "file": "Audio/The_Walking_Dead_S4E8_Prison_Battle_Movie_English.html"
               },
-              "icon": "code-2",
-              "title": "The_Walking_Dead_S4E8_Prison_Battle_Movie_English"
+              "icon": "lucide-ghost",
+              "title": "borrax-html-view"
             }
           },
           {
@@ -25,8 +25,8 @@
             "state": {
               "type": "hl-bookshelf-view",
               "state": {},
-              "icon": "library",
-              "title": "书架"
+              "icon": "lucide-ghost",
+              "title": "hl-bookshelf-view"
             }
           },
           {
@@ -35,10 +35,10 @@
             "state": {
               "type": "borrax-html-view",
               "state": {
-                "file": "Audio/英语旅行口语·十小时精选精听.html"
+                "file": "Audio/DAY2_PART2_Everyday_Vocabulary_A1-C2.html"
               },
               "icon": "code-2",
-              "title": "英语旅行口语·十小时精选精听"
+              "title": "DAY2_PART2_Everyday_Vocabulary_A1-C2"
             }
           },
           {
@@ -72,9 +72,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true,
-                "showSearch": true,
-                "searchQuery": ""
+                "autoReveal": true
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -189,13 +187,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Audio/Learn_Real-Life_English_What_I_Eat_in_a_Week.html",
+                "file": "Audio/DAY2_PART2_Everyday_Vocabulary_A1-C2.html",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "大纲"
+              "title": "DAY2_PART2_Everyday_Vocabulary_A1-C2 的大纲"
             }
           },
           {
@@ -231,12 +229,11 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 572,
-    "collapsed": true
+    "width": 572
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -255,22 +252,22 @@
   },
   "active": "b85bf38fbd74f9fa",
   "lastOpenFiles": [
-    "Audio/英语精读手册_地道表达精讲_努力就能变有钱.html",
-    "Audio/Rachels_English_Movie_Practice.html",
-    "Audio/美音省音精听手册-N后省略T.html",
+    "Audio/DAY1_PART4_Sleep_English_Shadowing.html",
+    "Audio/Blue 相关表达全解 · English by Jay 听说精读.html",
+    "Audio/chaplin_great_dictator_speech_english_learning.html",
+    "Audio/Bob_Topic_Change_英语学习.html",
+    "Audio/Arthur_Fleck_访谈_地道英语表达学习_v2.html",
+    "Audio/A Day in Boston 慢速英语Vlog地道表达学习_v2.html",
+    "Audio/AI口译时代人工译员何去何从_BBC播客英语精学.html",
+    "Audio/AI Isn't as Powerful as We Think - Hannah Fry 地道表达学习.html",
+    "Audio/英语十二句型原声精听课.html",
+    "Audio/英语生活口语·一天原声精听.html",
+    "Audio/英语旅行口语·十小时精选精听.html",
     "been 还是 gone.md",
     "未命名 1.md",
-    "Audio/辩论视频英语学习笔记.html",
-    "Audio/英语生活口语·一天原声精听.html",
     "深圳城市介绍视频_地道英文高频表达精讲.md",
     "英语口语8个句子骨架_教学拆解文字稿.md",
-    "Audio/英语十二句型原声精听课.html",
     "英文教学视频《美式英语频率最高的句子》.md",
-    "Audio/The_Walking_Dead_S4E8_Prison_Battle_Movie_English.html",
-    "Audio/The_Walking_Dead_Negan_English_Learning.html",
-    "Audio/What do tech pioneers think about the AI revolution - 地道表达学习.html",
-    "Audio/Survival_English_Walking_Dead.html",
-    "Audio/LA-Vlog-地道英文句式拆解.html",
     "英语中常用副词.md",
     "常用征求他人意见看法和回应.md",
     "关系代词Who.md",

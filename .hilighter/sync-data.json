@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "exportedAt": 1794815911271,
-  "writerId": "1742fe5e-932e-4703-bdbc-64693caf8920",
+  "exportedAt": 1796891787881,
+  "writerId": "fef2b5e7-09e1-4e1e-a189-30b737f659d9",
   "count": 6,
   "highlights": [
     {
@@ -14,7 +14,10 @@
       "createdAt": 1794815763464,
       "anchorType": "note",
       "contextQuote": "10. I get off work at five.",
-      "updatedAt": 1794815776771
+      "updatedAt": 1794815776771,
+      "cardFields": {},
+      "sourceHighlightIds": [],
+      "links": []
     },
     {
       "id": "4e4a83b7-24ae-49be-85c8-ef8077cdbfc7",
@@ -25,7 +28,10 @@
       "lineIndex": 0,
       "createdAt": 1794815737116,
       "anchorType": "note",
-      "contextQuote": "10. I get off work at five."
+      "contextQuote": "10. I get off work at five.",
+      "cardFields": {},
+      "sourceHighlightIds": [],
+      "links": []
     },
     {
       "id": "7524fde0-6c1f-4dc1-a115-7e72322dff66",
@@ -36,7 +42,10 @@
       "lineIndex": 0,
       "createdAt": 1794815627177,
       "anchorType": "note",
-      "contextQuote": "Could you imagine that this work is only from an old black-and-white blueprint and a WorldSkills gold medalist recreated entirely by hand?"
+      "contextQuote": "Could you imagine that this work is only from an old black-and-white blueprint and a WorldSkills gold medalist recreated entirely by hand?",
+      "cardFields": {},
+      "sourceHighlightIds": [],
+      "links": []
     },
     {
       "id": "9a1672e9-2df1-4e5e-9e30-d47de523b379",
@@ -46,7 +55,10 @@
       "sourcePath": "世界技能博物馆_视频英文转写稿_中英对照.md",
       "lineIndex": 22,
       "createdAt": 1794815533015,
-      "colorHex": "#87ceeb"
+      "colorHex": "#87ceeb",
+      "cardFields": {},
+      "sourceHighlightIds": [],
+      "links": []
     },
     {
       "id": "c8cf7e4c-d540-4c3f-92a0-78031fbc79f1",
@@ -57,7 +69,10 @@
       "lineIndex": 205,
       "createdAt": 1794815469798,
       "colorHex": "#ffd700",
-      "updatedAt": 1794815828635
+      "updatedAt": 1794815828635,
+      "cardFields": {},
+      "sourceHighlightIds": [],
+      "links": []
     },
     {
       "id": "544aa9fc-d5aa-438d-9506-d8e522645a3b",
@@ -67,7 +82,10 @@
       "sourcePath": "深圳城市介绍视频_地道英文高频表达精讲.md",
       "lineIndex": 98,
       "createdAt": 1794815368994,
-      "colorHex": "#87ceeb"
+      "colorHex": "#87ceeb",
+      "cardFields": {},
+      "sourceHighlightIds": [],
+      "links": []
     }
   ],
   "tombstones": [
