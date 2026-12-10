@@ -35,10 +35,10 @@
             "state": {
               "type": "borrax-html-view",
               "state": {
-                "file": "Audio/Fast_English_Survival_Guide_学习页面.html"
+                "file": "Audio/Rachels_English_Movie_Practice.html"
               },
               "icon": "code-2",
-              "title": "Fast_English_Survival_Guide_学习页面"
+              "title": "Rachels_English_Movie_Practice"
             }
           },
           {
@@ -187,13 +187,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Audio/The_Walking_Dead_Negan_English_Learning.html",
+                "file": "Audio/Rachels_English_Movie_Practice.html",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "The_Walking_Dead_Negan_English_Learning 的大纲"
+              "title": "Rachels_English_Movie_Practice 的大纲"
             }
           },
           {
@@ -250,8 +250,11 @@
       "hilighter:打开 HiLighter 书架": false
     }
   },
-  "active": "b00e4a60ce85bba4",
+  "active": "b85bf38fbd74f9fa",
   "lastOpenFiles": [
+    "Audio/Shadowing_Practice_Cafe_English_Learning.html",
+    "Audio/Survival_English_Walking_Dead.html",
+    "Audio/The_Walking_Dead_Negan_English_Learning.html",
     "Audio/What do tech pioneers think about the AI revolution - 地道表达学习.html",
     "Audio/Godfather_of_AI_地道英语句式学习.html",
     "Audio/墨尔本酒店英语学习页面.html",
@@ -260,9 +263,6 @@
     "Audio/AI口译时代人工译员何去何从_BBC播客英语精学.html",
     "Audio/英语精读手册_地道表达精讲_努力就能变有钱.html",
     "Audio/为什么这么多男性戒掉色情内容_BBC播客英语精学.html",
-    "Audio/Bob_Topic_Change_英语学习.html",
-    "Audio/Fast_English_Survival_Guide_学习页面.html",
-    "Audio/Desperate_Housewives_S01E03_English_Learning.html",
     "been 还是 gone.md",
     "未命名 1.md",
     "深圳城市介绍视频_地道英文高频表达精讲.md",
