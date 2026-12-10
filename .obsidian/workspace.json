@@ -35,10 +35,10 @@
             "state": {
               "type": "borrax-html-view",
               "state": {
-                "file": "Audio/Jensen_Huang_演讲英语学习.html"
+                "file": "Audio/Desperate_Housewives_S01E03_English_Learning.html"
               },
               "icon": "code-2",
-              "title": "Jensen_Huang_演讲英语学习"
+              "title": "Desperate_Housewives_S01E03_English_Learning"
             }
           },
           {
@@ -187,13 +187,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Audio/Jensen_Huang_演讲英语学习.html",
+                "file": "Audio/Desperate_Housewives_S01E03_English_Learning.html",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Jensen_Huang_演讲英语学习 的大纲"
+              "title": "Desperate_Housewives_S01E03_English_Learning 的大纲"
             }
           },
           {
@@ -252,6 +252,9 @@
   },
   "active": "b85bf38fbd74f9fa",
   "lastOpenFiles": [
+    "Audio/DAY1_PART4_Sleep_English_Shadowing.html",
+    "Audio/I Left The Man I Love For A Monster_英语学习.html",
+    "Audio/Jensen_Huang_演讲英语学习.html",
     "Audio/LA-Vlog-地道英文句式拆解.html",
     "Audio/Learn_Real-Life_English_What_I_Eat_in_a_Week.html",
     "Audio/Memorise 10 LONG Phrases 英语学习-完整版.html",
@@ -260,9 +263,6 @@
     "Audio/Survival_English_Walking_Dead.html",
     "Audio/The_Walking_Dead_Negan_English_Learning.html",
     "Audio/What do tech pioneers think about the AI revolution - 地道表达学习.html",
-    "Audio/Godfather_of_AI_地道英语句式学习.html",
-    "Audio/墨尔本酒店英语学习页面.html",
-    "Audio/李飞飞访谈_英语精听学习_v2.html",
     "been 还是 gone.md",
     "未命名 1.md",
     "深圳城市介绍视频_地道英文高频表达精讲.md",
