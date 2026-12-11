@@ -35,10 +35,10 @@
             "state": {
               "type": "borrax-html-view",
               "state": {
-                "file": "Audio/Bob_Topic_Change_英语学习.html"
+                "file": "Audio/12个实用句型_EP16_拆解.html"
               },
               "icon": "code-2",
-              "title": "Bob_Topic_Change_英语学习"
+              "title": "12个实用句型_EP16_拆解"
             }
           },
           {
@@ -72,7 +72,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -252,6 +254,8 @@
   },
   "active": "b85bf38fbd74f9fa",
   "lastOpenFiles": [
+    "6个简短英文回应.md",
+    "Audio/Bob_Topic_Change_英语学习.html",
     "Audio/Desperate_Housewives_S01E03_English_Learning.html",
     "Audio/DAY1_PART4_Sleep_English_Shadowing.html",
     "Audio/I Left The Man I Love For A Monster_英语学习.html",
@@ -261,8 +265,6 @@
     "Audio/Memorise 10 LONG Phrases 英语学习-完整版.html",
     "Audio/Rachels_English_Movie_Practice.html",
     "Audio/Shadowing_Practice_Cafe_English_Learning.html",
-    "Audio/Survival_English_Walking_Dead.html",
-    "Audio/The_Walking_Dead_Negan_English_Learning.html",
     "been 还是 gone.md",
     "未命名 1.md",
     "深圳城市介绍视频_地道英文高频表达精讲.md",
